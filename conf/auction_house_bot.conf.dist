@@ -1,0 +1,31 @@
+[auction_house_bot]
+###################################################################################################
+# UNDERMINE EXCHANGE
+#
+# How the auction house bot treats the auctions of playerbots. Its other settings are in worldserver.conf.
+#
+#    AuctionHouseBot.Platform
+#       Description: The bots that play on this server. Only needed by AuctionHouseBot.Seller.CountBotListings and
+#                    AuctionHouseBot.Buyer.BotListings, the auction house bot itself works with and without bots.
+#                    ".ahbot platform" shows what was found.
+#       Default:     "auto"         - (Whichever is built and switched on)
+#                    "playerbotv2"  - (PlayerbotV2)
+#                    "tortoisebots" - (TortoiseBots. Its own auction seller stands back while this one is on.)
+#                    "none"         - (Treat bots like players)
+
+AuctionHouseBot.Platform = "auto"
+
+#
+#    AuctionHouseBot.Seller.CountBotListings
+#       Description: What bots put up counts as stock, so the seller adds less.
+#       Default:     0
+
+AuctionHouseBot.Seller.CountBotListings = 0
+
+#
+#    AuctionHouseBot.Buyer.BotListings
+#       Description: The buyer also buys what bots sell. 0 = only from real players, so its budget is theirs alone.
+#       Default:     1
+
+AuctionHouseBot.Buyer.BotListings = 1
+
