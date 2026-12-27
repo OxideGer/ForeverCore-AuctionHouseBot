@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="images/forevercore-banner.png" alt="ForeverCore - Undermine Exchange" width="860">
+
 # Undermine Exchange
 
 **Teaches ForeverCore's Auction House Bot to tell bots from real players.**
